@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "DocuScan Lite",
+    "slug": "docuscan-lite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.docuscanlite.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "DocuScan Lite needs camera access to scan documents.",
+        "NSPhotoLibraryUsageDescription": "DocuScan Lite needs photo library access to save scanned documents.",
+        "NSPhotoLibraryAddUsageDescription": "DocuScan Lite needs permission to save scanned documents to your photo library."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.docuscanlite.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow DocuScan Lite to access your camera to scan documents."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow DocuScan Lite to save scanned documents to your photo library.",
+          "savePhotosPermission": "Allow DocuScan Lite to save scanned documents to your device.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ]
+  }
+}
